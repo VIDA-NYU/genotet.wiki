@@ -93,6 +93,7 @@ If it is async, then you may need to add an async callback to render().
 ### chart-renderer.js
 The renderer visualizes the data. The data is stored under _view.data_.
 The following code shows a simple example of rendering 5 circles.
+The _render_ function is usually the entry point of rendering.
 ```js
 var extObject = {
   render: function() {
@@ -136,6 +137,7 @@ Each time the button gets clicked, the color switches from red to blue (or vice 
 
 The _view.getJqController_ function returns a jquery selection corresponding to the controller div at the top-right corner of Genotet. The button is appended to that div. Its click callback is defined as the _toggleColor_ function, implemented within chart-view.js. The controlled data is _view.data_ JSON object.
 
+The _display_ function is usually the entry point of showing the controller.
 ```js
 var extObject = {
   display: function() {
