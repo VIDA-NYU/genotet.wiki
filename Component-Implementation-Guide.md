@@ -126,7 +126,7 @@ var ChartRenderer = Renderer.extend(extObject);
 Notice the line with _view.getViewWidth()_. This is an example of getting the state of the view from the renderer. 
 This is useful for updating the view when the view gets resized.
 
-The view base class supports a series of get functions to allow its inheriting views' loader/controller/renderer to be aware of the view's state. See [view API](http://github.com/yubowenok) documentation for details.
+The view base class supports a series of get functions to allow its inheriting views' loader/controller/renderer to be aware of the view's state. See [view API](https://github.com/ViDA-NYU/genotet/wiki/View-API-(view.js)) documentation for details.
 
 ### chart-controller.js
 The controller of a view defines the UI necessary to modify the visualization.
