@@ -3,8 +3,8 @@ Simply modify the following function _createTestViews_ to specify the default te
 
 ```js
 function createTestViews() {
-  // You can add your test views here to define the action for "Test Preset" button
-  // The views defined here will be launched when the system starts
+  // The views defined here will be launched when the system starts,
+  // and when "Test Preset" button is hit
   createView("Chart", "chart").load();
   createView("Network", "network").load();
   createView("Genome Browser", "binding").load();
