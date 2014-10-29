@@ -12,12 +12,10 @@ function createTestViews() {
   /*
    * the following code create a network and load some data
    */
-  /*
   var netview = createView("Network1", "network");
   netview.load({
     network: "th17",
     genesRegex: "^BATF$|^RORC$|^STAT3$|^FOSL2$|^MAF$|^IRF4$"
   });
-  */
 }
 ```
