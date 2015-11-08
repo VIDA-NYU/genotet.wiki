@@ -5,6 +5,7 @@
 
 ### Get network
 Gets the sub-network with the given genes.
+- {string} _type_ = 'network'
 - {string} _networkName_ Name of the network.
 - {string} _geneRegex_ Regex that selecting the genes of the network.
 
@@ -27,6 +28,7 @@ Gets the sub-network with the given genes.
 
 ### Incident edges
 Finds the incident edges of a given gene.
+- {string} _type_ = 'incidentEdges'
 - {string} _networkName_ Name of the network.
 - {string} _geneName_ Name of the gene
 
@@ -42,6 +44,7 @@ Finds the incident edges of a given gene.
 
 ### Combined regulation
 Finds the targets regulated by all the given TFs.
+- {string} _type_ = 'combinedRegulation'
 - {string} _networkName_ Name of the network.
 - {string} _geneRegex_ Regex that selects the TFs.
 
@@ -54,10 +57,34 @@ Finds the targets regulated by all the given TFs.
 ], ...]
 ```
 
-## Binding
+## Binding (genome browser)
 
+### Binding histogram
+Gets a sampled histogram of the binding data.
+- {string} _type_ = 'binding'
+- {string} _gene_ Gene name of the binding regulator.
+- {string} _chr_ Chromosome.
+- {number} _startCoordinate_ Start coordinate of the binding range.
+- {number} _endCoordinate_ End coordinate of the binding range.
+
+**Return**
+```js
+{
+  gene: string,
+  chr: string,
+  xMin: number,
+  xMax: number,
+  valueMin: number,
+  valueMax: number,
+  values: [{
+    x: number, // histogram's x coordinate
+    value: number
+  }, ...]
+}
+```
 ### Get exons
 Get the full list of exons.
+- {string} _type_ = 'exons'
 
 **Return**
 ```js
@@ -77,4 +104,80 @@ Get the full list of exons.
 }, ...]
 ```
 
+### Gene locus
+Searches the exon file for a given gene.
+- {string} _type_ = 'locus'
+- {string} _gene_ Name of the gene to be searched for.
+
+**Return**
+```js
+// Locus found
+{
+  success: true,
+  chr: string, // the locus chromosome the gene is at
+  txStart: number,
+  txEnd: number
+}
+// Gene does not exist in exons file
+{
+  success: false
+}
+```
 ## Expression Matrix
+
+### Get matrix
+Gets the expression matrix, with given genes and experiment conditions.
+- {string} _type_ = 'expression'
+- {string} _matrixName_ Name of the expression matrix.
+- {string} _geneRegex_ Regex selecting the genes (rows).
+- {string} _conditionRegex_ Regex selecting the experiment conditions (columns).
+
+**Return**
+```js
+{
+  matrix: Array<Array<number>>, // 2D matrix data
+  valueMin: number, // of values in selected rows and columns
+  valueMax: number,
+  valueMinAll: number, // of all matrix valuse
+  valueMaxAll: number
+}
+```
+
+### Gene profile
+Gets the profile plot data for a given gene.
+- {string} _type_ = 'profile'
+- {string} _matrixName_ Name of the expression matrix.
+- {string} _gene_ Name of the gene to profile.
+
+
+**Return**
+```js
+{
+  gene: string,
+  values: [number, ...], // value for each column, sequentially
+  valuesTFA: [{
+    value: number,
+    column: number // column index. TFA values exist for a subset of values.
+  }, ...]
+}
+```
+
+
+# POST requests
+
+## File upload
+- {string} _type_ = 'upload'
+- {string} _fileType_ = 'network' / 'binding' / 'expression'
+
+**Return**
+```js
+// Upload and save successful
+{
+  success: true
+}
+// Upload and save failed
+{
+  success: false,
+  message: string // reason of failure, for logging
+}
+```
