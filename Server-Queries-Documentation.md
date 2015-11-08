@@ -46,10 +46,35 @@ Finds the targets regulated by all the given TFs.
 - {string} _geneRegex_ Regex that selects the TFs.
 
 **Return**
-```
+```js
 [{
   id: string,
   isTF: string,
   label: string
 ], ...]
 ```
+
+## Binding
+
+### Get exons
+Get the full list of exons.
+
+**Return**
+```js
+[{
+  name: string,
+  name2: string,
+  chr: string,
+  strand: string, // '+' or '-'
+  txStart: number,
+  txEnd: number,
+  cdsStart: number,
+  cdsEnd: number,
+  exonRanges: [{
+    start: number,
+    end: number
+  }, ...]
+}, ...]
+```
+
+## Expression Matrix
