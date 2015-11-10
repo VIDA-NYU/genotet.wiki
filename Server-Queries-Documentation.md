@@ -3,6 +3,19 @@
 
 ## Network
 
+### List network
+Gets the info for all uploaded networks.
+- {string} _type_ = 'list-network'
+
+**Return**
+```js
+[{
+  fileName: string,
+  networkName: string,
+  description: string
+}, ...]
+```
+
 ### Get network
 Gets the sub-network with the given genes.
 - {string} _type_ = 'network'
@@ -58,6 +71,19 @@ Finds the targets regulated by all the given TFs.
 ```
 
 ## Binding (genome browser)
+
+### List binding genes
+Gets the list of supported binding genes.
+- {string} _type_ = 'list-binding'
+
+**Return**
+```js
+[{
+  fileName: string,
+  gene: string,
+  description: string
+}, ...]
+```
 
 ### Binding histogram
 Gets a sampled histogram of the binding data.
@@ -124,6 +150,19 @@ Searches the exon file for a given gene.
 }
 ```
 ## Expression Matrix
+
+### List matrix
+Gets the list of uploaded expression matrices.
+- {string} _type_ = 'list-expression'
+
+**Return**
+```js
+[{
+  fileName: string,
+  matrixName: string,
+  description: string
+}, ...]
+```
 
 ### Get matrix
 Gets the expression matrix, with given genes and experiment conditions.
