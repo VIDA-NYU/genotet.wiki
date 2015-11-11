@@ -90,8 +90,9 @@ Gets a sampled histogram of the binding data.
 - {string} _type_ = 'binding'
 - {string} _gene_ Gene name of the binding regulator.
 - {string} _chr_ Chromosome.
-- {number} _startCoordinate_ Start coordinate of the binding range.
-- {number} _endCoordinate_ End coordinate of the binding range.
+- {number=} _startCoordinate_ Start coordinate of the binding range. If not given, use the entire histogram range.
+- {number=} _endCoordinate_ End coordinate of the binding range. If not given, use the entire histogram range.
+- {number=} _numSamples_ Number of samples. If not specified, use the default number.
 
 **Return**
 ```js
