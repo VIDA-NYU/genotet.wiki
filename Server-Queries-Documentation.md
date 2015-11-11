@@ -101,7 +101,7 @@ Gets a sampled histogram of the binding data.
   xMin: number,
   xMax: number,
   valueMax: number,
-  valueMaxAll: number,
+  allValueMax: number,
   values: [{
     x: number, // histogram's x coordinate
     value: number
@@ -174,11 +174,14 @@ Gets the expression matrix, with given genes and experiment conditions.
 **Return**
 ```js
 {
-  matrix: Array<Array<number>>, // 2D matrix data
+  values: Array<Array<number>>, // 2D matrix data
   valueMin: number, // of values in selected rows and columns
   valueMax: number,
-  valueMinAll: number, // of all matrix valuse
-  valueMaxAll: number
+  allValueMin: number, // of all matrix valuse
+  allValueMax: number,
+  geneNames: [string, ...], // As row labels
+  conditionNames: [string, ...], // As column labels
+  allGeneNames: [string, ...] // All gene names in the matrix (not necessarily selected by regex)
 }
 ```
 
