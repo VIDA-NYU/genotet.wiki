@@ -102,6 +102,8 @@ Gets a sampled histogram of the binding data.
   xMax: number,
   valueMin: number,
   valueMax: number,
+  valueMinAll: number,
+  valueMaxAll: number,
   values: [{
     x: number, // histogram's x coordinate
     value: number
