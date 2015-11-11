@@ -180,8 +180,7 @@ Gets the expression matrix, with given genes and experiment conditions.
   allValueMin: number, // of all matrix valuse
   allValueMax: number,
   geneNames: [string, ...], // As row labels
-  conditionNames: [string, ...], // As column labels
-  allGeneNames: [string, ...] // All gene names in the matrix (not necessarily selected by regex)
+  conditionNames: [string, ...] // As column labels
 }
 ```
 
