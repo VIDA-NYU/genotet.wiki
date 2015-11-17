@@ -150,6 +150,23 @@ Searches the exon file for a given gene.
   success: false
 }
 ```
+
+### Bed motifs
+Gets the motif ranges in bed data.
+- {string} _type_ = 'bed'
+- {string} _chr_ Chromosome.
+- {number} _xl_ Left coordinate of the query range.
+- {number} _xr_ Right coordinate of the query range.
+
+**Return**
+```js
+[{
+  chromStart: number,
+  chromEnd: number,
+  name: string
+}, ...]
+```
+
 ## Expression Matrix
 
 ### List matrix
