@@ -151,7 +151,7 @@ Searches the exon file for a given gene.
 }
 ```
 
-### Bed motifs
+### Read bed
 Gets the motif ranges in bed data.
 - {string} _type_ = 'bed'
 - {string} _chr_ Chromosome.
