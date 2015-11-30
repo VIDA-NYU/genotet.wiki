@@ -155,6 +155,19 @@ Searches the exon file for a given gene.
 }
 ```
 
+### List bed
+Gets the info for all uploaded bed tracks.
+- {string} _type_ = 'list-bed'
+
+**Return**
+```js
+[{
+  fileName: string,
+  bedName: string,
+  description: string
+}, ...]
+```
+
 ### Get bed motifs.
 Gets the motif ranges in bed data.
 - {string} _type_ = 'bed'
