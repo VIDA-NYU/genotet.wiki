@@ -36,7 +36,10 @@ Gets the sub-network with the given genes.
     source: string
     target: string
     weight: Array of number
-  }, ...]
+  }, ...],
+  valueNames: strings for names of each weight,
+  wmax: number of max weight,
+  wmin: number of min weight
 }
 ```
 
