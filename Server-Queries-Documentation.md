@@ -181,7 +181,7 @@ Gets the motif ranges in bed data.
 [{
   chromStart: number,
   chromEnd: number,
-  name: string
+  label: string
 }, ...]
 ```
 
