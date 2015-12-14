@@ -1,4 +1,4 @@
-Genotet uses [Gulp](gulpjs.com) to manage automated build, test and development.
+Genotet uses [Gulp](http://gulpjs.com) to manage automated build, test and development.
 
 ### Default Build
 The default version will minify and optimize the js sources. If you are developing, use the dev build instead.
