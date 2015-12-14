@@ -1,4 +1,5 @@
 ### For Developers
+* [Build Environment](https://github.com/ViDA-NYU/genotet/wiki/Build-and-Dev-Environment)
 * [Server Queries Documentation](https://github.com/ViDA-NYU/genotet/wiki/Server-Queries-Documentation)
 
 ### Obsolete
