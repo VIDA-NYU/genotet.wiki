@@ -1,5 +1,7 @@
 Genotet uses [Gulp](http://gulpjs.com) to manage automated build, test and development.
 
+You can checkout details of build info in **gulpfile.js**.
+
 ### Default Build
 The default version will minify and optimize the js sources. If you are developing, use the dev build instead.
 ```bash
@@ -26,5 +28,3 @@ To test the build:
 ```bash
 gulp test
 ```
-
-You can checkout details of build info in gulpfile.js.
