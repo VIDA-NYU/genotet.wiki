@@ -7,6 +7,7 @@ gulp
 ```
 
 ### Dev Build
+The dev build does not minify the source codes so that it is easier to debug. However, it will concat the sources so that only one js file is loaded in the html.
 ```bash
 gulp dev
 ```
