@@ -16,7 +16,7 @@ gulp dev
 To only run lint on the code:
 ```bash
 # lint the front-end sources
-gulp lint-front
+gulp lint-frontend
 # lint the server sources
 gulp lint-server
 ```
@@ -26,3 +26,5 @@ To test the build:
 ```bash
 gulp test
 ```
+
+You can checkout details of build info in gulpfile.js.
