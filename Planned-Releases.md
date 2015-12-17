@@ -4,7 +4,7 @@ This page describes the planned releases of Genotet, and their feature summaries
 ### Summary
 Refactors the previous code base and provides a cleaner, easier-to-use interface to the user, along with custom data upload functionality.
 ### Details
-* Data upload
+* Data Upload
   - Accept uploaded binding dat; Store serialized data structures for binding queries.
   - Accept uploaded bed tracks; Store serialized data structures for bed queries.
   - Accept uploaded networks & expression matrices; Store networks in text file.
