@@ -1,4 +1,4 @@
-This page describes the planned releases of Genotet, and their features summaries.
+This page describes the planned releases of Genotet, and their feature summaries.
 
 ## Release Jan 15, 2016
 ### Summary
@@ -39,13 +39,13 @@ The user interface supports the selection of uploaded data.
   - Edit the binding data
     - User may choose binding tracks to add/remove.
     - User may choose bed tracks to add/remove.
-* Linked Queries
+* Linked Queries: The linked queries are only supported for preset layouts, e.g. 1 network + 1 expression + 1 genome browser.
   - Clicking a network node loads the binding track for the clicked gene, in the 1st binding track.
   - Clicking a network node loads the gene profile for the clicked gene.
   - Clicking a network edge _(s, t)_ loads the binding track for gene _s_, in the 1st binding track. All binding tracks are then centered at the locus of _t_.
   - Clicking a network edge _(s, t)_ loads the gene profiles for gene _s_ and _t_.
+  - The linked queries shall be built with a code architecture that is extensible to user-configurable linked query settings.
 
-The linked queries are only supported for preset layout, e.g. 1 network + 1 expression + 1 genome browser.
 
 * User Interface
   - Side panel for view control options.
