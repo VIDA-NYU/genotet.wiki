@@ -173,8 +173,8 @@ Gets the motif ranges in bed data.
 - {string} _type_ = 'bed'
 - {string} _bedName_ Name of the bed track data.
 - {string} _chr_ Chromosome.
-- {number} _xl_ Left coordinate of the query range.
-- {number} _xr_ Right coordinate of the query range.
+- {number} _startCoordinate_ Left coordinate of the query range.
+- {number} _endCoordinate_ Right coordinate of the query range.
 
 **Return**
 ```js
