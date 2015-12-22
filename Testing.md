@@ -1,0 +1,39 @@
+Genotet testing takes two major parts: front-end testing and server testing.
+
+## Server for Testing
+Genotet requires a backend server at anytime to run properly, even during automated testing. The server accepts a config file which should direct data paths to _dist/data_ folder during testing.
+
+To run the server during testing:
+```bash
+node server/server.js --config=test/config
+```
+
+The test data under _dist/data_ are from _test/data_ and will be copied to _dist/data_ when running:
+```bash
+gulp test
+```
+
+## Testing the Front-end
+
+### Automated Testing
+Genotet uses [QUnit](http://qunitjs.com/) and [PhantomJS2](http://phantomjs.org/) to automate front-end testing. The test cases (QUnit.test) will be concatenated into a single test file _genotet-test.js_, which will be included in index.html **only when gulp builds test**.
+
+Gulp removes the non-production related scripts and resources from index.html when it builds _default_.
+However, it preserves testing related resources (wrapped by build:test comments) when it builds _test_.
+
+### Manual Testing
+View creation on system loading is only enabled in dev mode.
+Similar with automated testing, view creation on system loading is now part of _dev/view.js_, which is loaded **only when gulp builds dev**.
+
+## Testing the Server
+Genotet uses [Jasmine Node](https://github.com/mhevery/jasmine-node) and [Frisby](http://frisbyjs.com/) to test the backend server.
+
+Make sure that jasmine-node is installed:
+```bash
+npm install -g jasmine-node
+```
+
+Tests can be run independent of gulp.
+```bash
+jasmine-node test/jasmine-node
+```
