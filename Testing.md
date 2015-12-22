@@ -21,8 +21,9 @@ Genotet uses [QUnit](http://qunitjs.com/) and [PhantomJS2](http://phantomjs.org/
 The data for testing is initially located at _test/data_ and will be copied to _dist_ during testing. Front-end automated testing does not involve file uploads and assumes data has been uploaded before the system is run.
 
 ### Manual Testing
-View creation on system loading is only enabled in dev mode.
-Similar with automated testing, view creation on system loading is now part of _dev/view.js_, which is loaded **only when gulp builds _dev_**.
+View creation on system loading (previously written in _test.js_) is now only enabled in _dev_ mode.
+View creation on system loading is now part of _dev/view.js_.
+Similar to automated testing, _dev/*.js_ is loaded **only when gulp builds _dev_**.
 
 ## Testing the Server
 Genotet uses [Jasmine Node](https://github.com/mhevery/jasmine-node) and [Frisby](http://frisbyjs.com/) to test the backend server. Frisby sends requests directly to the backend server and checks its responses. 
