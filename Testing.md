@@ -37,5 +37,7 @@ npm install -g jasmine-node
 
 Tests can be run independent of gulp.
 ```bash
+# It is necessary to clean the dist folder first, otherwise previously uploaded data will interfere with new tests.
+gulp clean
 jasmine-node test/jasmine-node
 ```
