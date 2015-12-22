@@ -16,14 +16,11 @@ gulp test
 ## Testing the Front-end
 
 ### Automated Testing
-Genotet uses [QUnit](http://qunitjs.com/) and [PhantomJS2](http://phantomjs.org/) to automate front-end testing. The test cases (QUnit.test) will be concatenated into a single test file _genotet-test.js_, which will be included in index.html **only when gulp builds test**.
-
-Gulp removes the non-production related scripts and resources from index.html when it builds _default_.
-However, it preserves testing related resources (wrapped by build:test comments) when it builds _test_.
+Genotet uses [QUnit](http://qunitjs.com/) and [PhantomJS2](http://phantomjs.org/) to automate front-end testing. The test cases (QUnit.test) will be concatenated into a single test file _genotet-test.js_, which will be included in index.html **only when gulp builds _test_**. Gulp removes the non-production related scripts and resources from _index.html_ when it builds _default_. However, it preserves testing related resources (wrapped by build:test comments) when it builds _test_. Therefore, _index.html_ is no longer a static file but a source file to be built upon at _src/index.html_.
 
 ### Manual Testing
 View creation on system loading is only enabled in dev mode.
-Similar with automated testing, view creation on system loading is now part of _dev/view.js_, which is loaded **only when gulp builds dev**.
+Similar with automated testing, view creation on system loading is now part of _dev/view.js_, which is loaded **only when gulp builds _dev_**.
 
 ## Testing the Server
 Genotet uses [Jasmine Node](https://github.com/mhevery/jasmine-node) and [Frisby](http://frisbyjs.com/) to test the backend server.
