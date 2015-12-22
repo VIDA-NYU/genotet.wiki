@@ -56,4 +56,5 @@ The user interface supports the selection of uploaded data.
 * Build Infrastructure: Employ package management system (gulp)
 * Test Infrastructure
   - Support unit test for computational modules and functions.
-  - Support unit test for user interface and visualization related elements. Handle async tests.
+  - Support unit test for user interface and visualization related elements. Handle async tests. (QUnit)
+  - Support unit test for http requests to the server. (jasmine-node)
