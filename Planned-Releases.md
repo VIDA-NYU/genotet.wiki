@@ -45,6 +45,7 @@ The user interface supports the selection of uploaded data.
   - Clicking a network edge _(s, t)_ loads the binding track for gene _s_, in the 1st binding track. All binding tracks are then centered at the locus of _t_.
   - Clicking a network edge _(s, t)_ loads the gene profiles for gene _s_ and _t_.
   - The linked queries shall be built with a code architecture that is extensible to user-configurable linked query settings.
+  - User is able to upload a link mapping file, e.g. mapping each gene name in the network to a binding track name.
 
 
 * User Interface
