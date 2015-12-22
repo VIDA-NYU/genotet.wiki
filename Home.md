@@ -2,6 +2,7 @@
 * [Planned Releases](https://github.com/ViDA-NYU/genotet/wiki/Planned-Releases)
 * [Build Environment](https://github.com/ViDA-NYU/genotet/wiki/Build-Environment)
 * [Server Queries Documentation](https://github.com/ViDA-NYU/genotet/wiki/Server-Queries-Documentation)
+* [Testing](https://github.com/ViDA-NYU/genotet/wiki/Testing)
 
 ### Obsolete
 * [Component Implementation Guide](https://github.com/ViDA-NYU/genotet/wiki/Component-Implementation-Guide)
