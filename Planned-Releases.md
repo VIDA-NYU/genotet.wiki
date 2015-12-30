@@ -8,8 +8,7 @@ Refactors the previous code base and provides a cleaner, easier-to-use interface
   - Accept uploaded binding dat; Store serialized data structures for binding queries. (Finished)
   - Accept uploaded bed tracks; Store serialized data structures for bed queries. (Finished)
   - Accept uploaded networks & expression matrices; Store networks in text file. (Finished)
-  - Accept uploaded gene-binding mapping file. (To do: Jiaming)
-The user interface supports the selection of uploaded data.
+  - Accept uploaded gene-binding mapping file. The user interface supports the selection of uploaded data. (To do: Jiaming)
 
 * Network
   - Visualize the network
