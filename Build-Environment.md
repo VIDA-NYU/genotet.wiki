@@ -22,6 +22,10 @@ gulp lint-frontend
 # lint the server sources
 gulp lint-server
 ```
+You may also lint-test or lint-gulp. Linting frontend scss requires the scss_lint package.
+```
+gem install scss_lint
+```
 
 ### Test Build
 To test the build:
