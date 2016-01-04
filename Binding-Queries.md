@@ -1,9 +1,12 @@
-* [List Binding Genes](#list-binding-genes)
-* [Binding Histogram](#binding-histogram)
-* [Get Exons](#get-exons)
-* [Gene Locus](#gene-locus)
-* [List Bed](#list-bed)
-* [Bed Motifs](#bed-motifs)
+* Binding
+  - [List Binding Genes](#list-binding-genes)
+  - [Binding Histogram](#binding-histogram)
+* Exons
+  - [Get Exons](#get-exons)
+  - [Gene Locus](#gene-locus)
+* Bed
+  - [List Bed](#list-bed)
+  - [Bed Motifs](#bed-motifs)
 
 ### List Binding Genes
 Gets the list of supported binding genes.
