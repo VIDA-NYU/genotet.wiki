@@ -5,6 +5,7 @@
 
 ### List Network
 Gets the info for all uploaded networks.
+
 **Params**
 ```js
 type: string // ='list-network'
@@ -20,6 +21,7 @@ type: string // ='list-network'
 
 ### Get Network
 Gets the sub-network with the given genes.
+
 **Params**
 ```js
 type: string,         // ='network'
@@ -49,6 +51,7 @@ fileType: string      // Type of source file, 'bin' or 'text'.
 
 ### Incident Edges
 Finds the incident edges of a given gene.
+
 **Params**
 ```js
 type: string,         // ='incidentEdges'
@@ -67,6 +70,7 @@ geneName: string      // Name of the gene.
 
 ### Combined Regulation
 Finds the targets regulated by all the given TFs.
+
 **Params**
 ```js
 type: string,         // ='combinedRegulation'
