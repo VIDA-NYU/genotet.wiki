@@ -1,0 +1,126 @@
+* [List Binding Genes](#list-binding-genes)
+* [Binding Histogram](#binding-histogram)
+* [Get Exons](#get-exons)
+* [Gene Locus](#gene-locus)
+* [List Bed](#list-bed)
+* [Bed Motifs](#bed-motifs)
+
+### List Binding Genes
+Gets the list of supported binding genes.
+
+**Params**
+```js
+type: string,  // ='list-binding'
+```
+**Return**
+```js
+!Array<{
+  fileName: string,
+  gene: string,
+  description: string
+}>
+```
+
+### Binding Histogram
+Gets a sampled histogram of the binding data.
+
+**Params**
+```js
+type: string,         // ='binding'
+gene: string,         // Gene name of the binding regulator.
+chr: string,          // Chromosome.
+xl: ?number,          // Start coordinate of the binding range. If null, use the leftmost coordinate of the track.
+xr: ?number,          // End coordinate of the binding range. If null, use the rightmost coordinate of the track.
+numSamples: =number,  // Number of samples. If not specified, use the default number.
+**Return**
+```js
+{
+  gene: string,
+  chr: string,
+  xMin: number,
+  xMax: number,
+  valueMax: number,
+  allValueMax: number,
+  values: !Array<{
+    x: number, // histogram's x coordinate
+    value: number
+  }>
+}
+```
+### Get Exons
+Get the full list of exons.
+
+**Params**
+```js
+type: string // ='exons'
+```
+**Return**
+```js
+!Array<{
+  name: string,
+  name2: string,
+  chr: string,
+  strand: string, // '+' or '-'
+  txStart: number,
+  txEnd: number,
+  cdsStart: number,
+  cdsEnd: number,
+  exonRanges: !Array<{
+    start: number,
+    end: number
+  }>
+}>
+```
+
+### Gene Locus
+Searches the exon file for a given gene.
+
+**Params**
+```js
+type: string, // ='locus'
+gene: string  // Name of the gene to be searched for.
+```
+**Return**
+```js
+{
+  chr: string, // The locus chromosome the gene is at.
+  txStart: number,
+  txEnd: number
+}
+```
+
+### List Bed
+Gets the info for all uploaded bed tracks.
+
+**Params**
+```js
+type: string  // ='list-bed'
+```
+**Return**
+```js
+!Array<{
+  fileName: string,
+  bedName: string,
+  description: string
+}>
+```
+
+### Bed Motifs.
+Gets the motif ranges in bed data.
+
+**Params**
+```js
+type: string,     // ='bed'
+bedName: string,  // Name of the bed track data.
+chr: string,      // Chromosome.
+xl: ?number,      // Left coordinate of the query range. If null, use the leftmost coordinate of the track.
+xr: ?number       // Right coordinate of the query range. If null, use the rightmost coordinate of the track.
+```
+**Return**
+```js
+!Array<{
+  chromStart: number,
+  chromEnd: number,
+  label: string
+}>
+```
