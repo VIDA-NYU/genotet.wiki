@@ -1,6 +1,7 @@
 - [List Matrix](#list-matrix)
 - [Get Matrix](#get-matrix)
 - [Read Matrix](#read-matrix)
+- [Gene Profile](#gene-profile)
 
 ### List Matrix
 Gets the list of uploaded expression matrices.
@@ -66,7 +67,7 @@ conditionRegex: string  // Regex selecting the experiment conditions (columns).
 }
 ```
 
-### Gene profile
+### Gene Profile
 Gets the profile plot data for a given gene.
 
 **Params**
