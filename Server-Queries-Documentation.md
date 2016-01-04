@@ -4,8 +4,8 @@
 * [File Upload](https://github.com/ViDA-NYU/genotet/wiki/File-Upload)
 
 ### Error Handling
-All server queries shall return corresponding result data in JSON on success.
-If a query failed, an error object is to be returned.
+All server queries shall return corresponding result in JSON on success.
+If a query failed, an error object is to be returned under the result object.
 ```js
 {
   error: {
