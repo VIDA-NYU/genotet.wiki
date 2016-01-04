@@ -8,6 +8,7 @@ Uploads a file.
 // POST request
 type: string,     // ='upload'
 fileType: string  // 'network' / 'binding' / 'expression' / 'bed'
+```
 **Return**
 ```js
 { // empty or error }
