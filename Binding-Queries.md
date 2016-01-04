@@ -105,7 +105,7 @@ type: string  // ='list-bed'
 }>
 ```
 
-### Bed Motifs.
+### Bed Motifs
 Gets the motif ranges in bed data.
 
 **Params**
