@@ -25,7 +25,7 @@ Gets the sub-network with the given genes.
 **Params**
 ```js
 type: string,         // ='network'
-networkName: string,  // Name of the network.
+fileName: string,     // File Name of the network.
 geneRegex: string,    // Regex that selecting the genes of the network.
 fileType: string      // Type of source file, 'bin' or 'text'.
 ```
@@ -55,7 +55,7 @@ Finds the incident edges of a given gene.
 **Params**
 ```js
 type: string,         // ='incidentEdges'
-networkName: string,  // Name of the network.
+fileName: string,     // File Name of the network.
 geneName: string      // Name of the gene.
 ```
 **Return**
@@ -74,7 +74,7 @@ Finds the targets regulated by all the given TFs.
 **Params**
 ```js
 type: string,         // ='combinedRegulation'
-networkName: string,  // Name of the network.
+fileName: string,     // File Name of the network.
 geneRegex: string     // Regex that selects the TFs.
 ```
 **Return**
