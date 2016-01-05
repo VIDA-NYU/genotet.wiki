@@ -25,7 +25,7 @@ Gets the expression matrix, with given genes and experiment conditions.
 **Params**
 ```js
 type: string,           // ='expression'
-matrixName: string,     // Name of the expression matrix.
+fileName: string,       // File Name of the expression matrix.
 geneRegex: string,      // Regex selecting the genes (rows).
 conditionRegex: string  // Regex selecting the experiment conditions (columns).
 ```
@@ -50,7 +50,7 @@ Gets the expression matrix, with given genes and experiment conditions.
 **Params**
 ```js
 type: string,           // ='read-expression'
-name: string,           // Name of the expression matrix.
+fileName: string,       // File name of the expression matrix.
 geneRegex: string,      // Regex selecting the genes (rows).
 conditionRegex: string  // Regex selecting the experiment conditions (columns).
 ```
