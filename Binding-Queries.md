@@ -30,7 +30,7 @@ Gets a sampled histogram of the binding data.
 **Params**
 ```js
 type: string,         // ='binding'
-gene: string,         // Gene name of the binding regulator.
+fileName: string,     // File name of the binding regulator.
 chr: string,          // Chromosome.
 xl: ?number,          // Start coordinate of the binding range. If null, use the leftmost coordinate of the track.
 xr: ?number,          // End coordinate of the binding range. If null, use the rightmost coordinate of the track.
