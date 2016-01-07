@@ -26,3 +26,5 @@ The required libraries and modules are instead defined by externs.
 Some externs are from [existing public repos](https://github.com/google/closure-compiler/tree/master/contrib) and the others either written by ourselves or modified from existing externs.
 
 Note that the compiled code is not used to run server. The compilation is only for type checking and ensuring code styles and quality.
+
+The jasmine-node test sources are compiled in a same way.
