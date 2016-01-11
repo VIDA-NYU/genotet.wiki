@@ -93,6 +93,8 @@ type: string,                   // ='expression-profile'
 matrixName: string,             // Matrix Name of the expression matrix.
 geneNames: !Array<string>,      // Name list selecting the genes (rows).
 conditionNames: !Array<string>  // Name list selecting the experiment conditions (columns).
+```
+
 **Return**
 ```js
 {
