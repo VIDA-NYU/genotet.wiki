@@ -101,8 +101,7 @@ conditionNames: !Array<string>  // Name list selecting the experiment conditions
   tfaValues: !Array<{
     index: number,         // column index. TFA values exist for a subset of values.
     value: number
-  }>
-  tfaValues: !Array<number>,       // 2D matrix data
+  }>,
   valueMin: number,                // of values in selected rows and columns
   valueMax: number
 }
