@@ -101,7 +101,7 @@ conditionNames: !Array<string>  // Name list selecting the experiment conditions
   geneNames: !Array<string>,       // As row labels
   conditionNames: !Array<string>,  // As column labels
   tfaValues: !Array<{
-    index: number,         // column index. TFA values exist for a subset of values.
+    index: number,                 // column index. TFA values exist for a subset of values.
     value: number
   }>,
   valueMin: number,                // of values in selected rows and columns
