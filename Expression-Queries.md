@@ -1,4 +1,5 @@
 - [List Matrix](#list-matrix)
+- [Get Matrix Information](#get-matrix-information)
 - [Get Matrix](#get-matrix)
 - [Read Matrix](#read-matrix)
 - [Gene Profile](#gene-profile)
@@ -19,26 +20,42 @@ type: string,  // ='list-expression'
 }>
 ```
 
+### Get Matrix Information
+Gets the expression matrix information, with given matrix name.
+
+**Params**
+```js
+type: string,       // ='expression-info'
+matrixName: string  // Matrix Name of the expression matrix.
+```
+**Return**
+```js
+{
+  allGeneNames: !Object<string>,       // All row labels
+  allConditionNames: !Object<string>,  // All column labels
+  allValueMin: number,                 // of all matrix values
+  allValueMax: number
+}
+```
+
 ### Get Matrix
 Gets the expression matrix, with given genes and experiment conditions.
 
 **Params**
 ```js
-type: string,           // ='expression'
-fileName: string,       // File Name of the expression matrix.
-geneRegex: string,      // Regex selecting the genes (rows).
-conditionRegex: string  // Regex selecting the experiment conditions (columns).
+type: string,                   // ='expression'
+matrixName: string,             // Matrix Name of the expression matrix.
+geneNames: !Array<string>,      // Name list selecting the genes (rows).
+conditionNames: !Array<string>  // Name list selecting the experiment conditions (columns).
 ```
 **Return**
 ```js
 {
-  values: Array<Array<number>>,  // 2D matrix data
-  valueMin: number,              // of values in selected rows and columns
-  valueMax: number,
-  allValueMin: number,           // of all matrix valuse
-  allValueMax: number,
-  geneNames: !Array<string>,     // As row labels
-  conditionNames: !Array<string> // As column labels
+  values: Array<Array<number>>,    // 2D matrix data
+  geneNames: !Array<string>,       // As row labels
+  conditionNames: !Array<string>,  // As column labels
+  valueMin: number,                // of values in selected rows and columns
+  valueMax: number
 }
 ```
 
@@ -72,17 +89,21 @@ Gets the profile plot data for a given gene.
 
 **Params**
 ```js
-type: string,        // ='profile'
-matrixName: string,  // Name of the expression matrix.
-gene: string,        // Name of the gene to profile.
+type: string,                   // ='expression-profile'
+matrixName: string,             // Matrix Name of the expression matrix.
+geneNames: !Array<string>,      // Name list selecting the genes (rows).
+conditionNames: !Array<string>  // Name list selecting the experiment conditions (columns).
 **Return**
 ```js
 {
-  gene: string,
-  values: !Array<number>,  // value for each column, sequentially
-  valuesTFA: !Array<{
-    value: number,
-    column: number         // column index. TFA values exist for a subset of values.
+  geneNames: !Array<string>,       // As row labels
+  conditionNames: !Array<string>,  // As column labels
+  tfaValues: !Array<{
+    index: number,         // column index. TFA values exist for a subset of values.
+    value: number
   }>
+  tfaValues: !Array<number>,       // 2D matrix data
+  valueMin: number,                // of values in selected rows and columns
+  valueMax: number
 }
 ```
