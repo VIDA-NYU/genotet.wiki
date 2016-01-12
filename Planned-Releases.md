@@ -19,16 +19,16 @@ Refactors the previous code base and provides a cleaner, easier-to-use interface
   - Edit the network
     - Query node list by gene names (text or regex). User may choose to add/remove genes. (Finished)
     - Query edge list by incident edges of selected gene. User may choose to add/remove edges. (To do: Jiaming)
-* Expression Matrix
+* Expression Matrix `Finished`
   - Visualize the expression matrix
-    - Show expression matrix as heatmap. (Finished)
-    - Box zoom in, and zoom out. (Finished)
+    - Show expression matrix as heatmap.
+    - Box zoom in, and zoom out.
   - Visualize the gene profiles
-    - Show selected gene profiles line charts (with or without TFA). (Finished)
+    - Show selected gene profiles line charts (with or without TFA).
   - Edit the expression matrix
-    - Query row list by gene names (text or regex). User may choose to add/remove rows. (Finished)
-    - Query condition list by condition names (text or regex). User may choose to add/remove columns. (Finished)
-    - User may choose to add/remove genes to be profiled. (Finished)
+    - Query row list by gene names (text or regex). User may choose to add/remove rows.
+    - Query condition list by condition names (text or regex). User may choose to add/remove columns.
+    - User may choose to add/remove genes to be profiled.
 * Genome Browser (Binding)
   - Visualize the binding data
     - Show overview tracks at top of the view. (Finished)
