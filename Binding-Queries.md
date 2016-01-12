@@ -35,6 +35,7 @@ chr: string,          // Chromosome.
 xl: ?number,          // Start coordinate of the binding range. If null, use the leftmost coordinate of the track.
 xr: ?number,          // End coordinate of the binding range. If null, use the rightmost coordinate of the track.
 numSamples: =number,  // Number of samples. If not specified, use the default number.
+```
 **Return**
 ```js
 {
