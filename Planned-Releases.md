@@ -22,9 +22,9 @@ Refactors the previous code base and provides a cleaner, easier-to-use interface
 * Expression Matrix
   - Visualize the expression matrix
     - Show expression matrix as heatmap. (Finished)
-    - Box zoom in, and zoom out. (To do: Liana)
+    - Box zoom in, and zoom out. (Finished)
   - Visualize the gene profiles
-    - Show selected gene profiles line charts (with or without TFA). (To do: Liana)
+    - Show selected gene profiles line charts (with or without TFA). (Finished)
   - Edit the expression matrix
     - Query row list by gene names (text or regex). User may choose to add/remove rows. (Finished)
     - Query condition list by condition names (text or regex). User may choose to add/remove columns. (Finished)
