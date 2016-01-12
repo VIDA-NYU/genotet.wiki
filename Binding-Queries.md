@@ -115,7 +115,7 @@ Gets the motif ranges in bed data.
 **Params**
 ```js
 type: string,     // ='bed'
-fileName: string,  // Name of the bed track data.
+bedName: string,  // Name of the bed track data.
 chr: string,      // Chromosome.
 xl: ?number,      // Left coordinate of the query range. If null, use the leftmost coordinate of the track.
 xr: ?number       // Right coordinate of the query range. If null, use the rightmost coordinate of the track.
