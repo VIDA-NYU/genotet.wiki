@@ -121,6 +121,7 @@ xl: ?number,      // Left coordinate of the query range. If null, use the leftmo
 xr: ?number       // Right coordinate of the query range. If null, use the rightmost coordinate of the track.
 ```
 **Return**
+
 The returned motifs will be sorted by first chrStart and then chrEnd.
 If the number of motifs in the query range exceeds the threshold (currently 200, aggregated motifs will be returned to 
 abstract the motif ranges).
