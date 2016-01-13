@@ -114,11 +114,11 @@ Gets the motif ranges in bed data.
 
 **Params**
 ```js
-type: string,     // ='bed'
-bedName: string,  // Name of the bed track data.
-chr: string,      // Chromosome.
-xl: ?number,      // Left coordinate of the query range. If null, use the leftmost coordinate of the track.
-xr: ?number       // Right coordinate of the query range. If null, use the rightmost coordinate of the track.
+type: string,            // ='bed'
+bedName: string,         // Name of the bed track data.
+chr: string,             // Chromosome.
+xl: (number|undefined),  // Left coordinate of the query range. If undefined, use the leftmost coordinate of the track.
+xr: (number|undefined)   // Right coordinate of the query range. If undefined, use the rightmost coordinate of the track.
 ```
 **Return**
 
@@ -129,7 +129,7 @@ Aggregated motif ranges will not have labels.
 ```js
 {
   aggregated: boolean,
-  !Array<{
+  motifs: !Array<{
     chrStart: number,
     chrEnd: number,
     label: (string|undefined)
