@@ -125,6 +125,7 @@ xr: ?number       // Right coordinate of the query range. If null, use the right
 The returned motifs will be sorted by first chrStart and then chrEnd.
 If the number of motifs in the query range exceeds the threshold (currently 200, aggregated motifs will be returned to 
 abstract the motif ranges).
+Aggregated motif ranges will not have labels.
 ```js
 {
   aggregated: boolean,
