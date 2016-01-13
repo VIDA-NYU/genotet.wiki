@@ -123,8 +123,8 @@ xr: ?number       // Right coordinate of the query range. If null, use the right
 **Return**
 ```js
 !Array<{
-  chromStart: number,
-  chromEnd: number,
+  chrStart: number,
+  chrEnd: number,
   label: string
 }>
 ```
