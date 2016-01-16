@@ -2,7 +2,7 @@
 - [Get Matrix Information](#get-matrix-information)
 - [Get Matrix](#get-matrix)
 - [Read Matrix](#read-matrix)
-- [Gene Profile](#gene-profile)
+- [TFA Profile](#tfa-profile)
 
 ### List Matrix
 Gets the list of uploaded expression matrices.
@@ -84,8 +84,8 @@ conditionRegex: string  // Regex selecting the experiment conditions (columns).
 }
 ```
 
-### Gene Profile
-Gets the profile plot data for a given gene.
+### TFA Profile
+Gets the TFA profile data for selected genes.
 
 **Params**
 ```js
