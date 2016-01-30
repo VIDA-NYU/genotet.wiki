@@ -1,7 +1,7 @@
 * Binding
   - [List Binding Genes](#list-binding-genes)
   - [Binding Histogram](#binding-histogram)
-  - [List Gene-binding Mapping Files](#list-gene-binding-mapping)
+  - [List Gene-binding Mapping Files](#list-gene-binding-mapping-files)
   - [Get Gene-binding Map](#get-gene-binding-map)
 * Exons
   - [Get Exons](#get-exons)
@@ -52,6 +52,17 @@ numSamples: =number,  // Number of samples. If not specified, use the default nu
     value: number
   }>
 }
+```
+### List Gene-binding Mapping Files
+Gets the list of gene-binding mapping files.
+
+**Params**
+```js
+type: string,  // ='list-mapping'
+```
+**Return**
+```js
+!Array<string>
 ```
 ### Get Exons
 Get the full list of exons.
