@@ -63,9 +63,7 @@ type: string,  // ='list-mapping'
 ```
 **Return**
 ```js
-!Array<
-  fileName: string
->
+fileList: !Array<string>
 ```
 
 ### Get Gene-binding Map
@@ -78,9 +76,7 @@ fileName: string,
 ```
 **Return**
 ```js
-{
-  gene: fileName
-}
+mappingName: !Object<string>
 ```
 
 ### Get Exons
