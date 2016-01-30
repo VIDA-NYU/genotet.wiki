@@ -1,6 +1,8 @@
 * Binding
   - [List Binding Genes](#list-binding-genes)
   - [Binding Histogram](#binding-histogram)
+  - [List Gene-binding Mapping Files](#list-gene-binding-mapping)
+  - [Get Gene-binding Map](#get-gene-binding-map)
 * Exons
   - [Get Exons](#get-exons)
   - [Gene Locus](#gene-locus)
