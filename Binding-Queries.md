@@ -53,6 +53,7 @@ numSamples: =number,  // Number of samples. If not specified, use the default nu
   }>
 }
 ```
+
 ### List Gene-binding Mapping Files
 Gets the list of gene-binding mapping files.
 
@@ -64,6 +65,20 @@ type: string,  // ='list-mapping'
 ```js
 !Array<string>
 ```
+
+### Get Gene-binding Map
+Gets the map of genes and binding file names.
+
+**Params**
+```js
+type: string,  // ='mapping'
+fileName: string,
+```
+**Return**
+```js
+!Object<string>
+```
+
 ### Get Exons
 Get the full list of exons.
 
