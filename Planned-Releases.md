@@ -38,7 +38,7 @@ Refactors the previous code base and provides a cleaner, easier-to-use interface
   - Edit the binding data
     - User may choose binding tracks to add/remove.
     - **User may choose bed tracks to add/remove. (To do: Liana)**
-* Linked Queries: The linked queries are only supported for preset layouts, e.g. 1 network + 1 expression + 1 genome browser. (To do: Liana)**
+* Linked Queries: The linked queries are only supported for preset layouts, e.g. 1 network + 1 expression + 1 genome browser.
   - **Clicking a network node loads the binding track for the clicked gene, in the 1st binding track. (To do: Liana)**
   - **Clicking a network node loads the gene profile for the clicked gene. (To do: Liana)**
   - **Clicking a network edge _(s, t)_ loads the binding track for gene _s_, in the 1st binding track. All binding tracks are then centered at the locus of _t_. (To do: Liana)**
