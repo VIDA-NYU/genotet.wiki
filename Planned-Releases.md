@@ -1,6 +1,6 @@
 This page describes the planned releases of Genotet, and their feature summaries.
 
-## Release Feb 1, 2016
+## Release Feb 15, 2016
 ### Summary
 Refactors the previous code base and provides a cleaner, easier-to-use interface to the user, along with custom data upload functionality.
 ### Details
