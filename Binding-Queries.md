@@ -22,7 +22,8 @@ type: string,  // ='list-binding'
 !Array<{
   fileName: string,
   gene: string,
-  description: string
+  description: string，
+  chrs: !Array<string>
 }>
 ```
 
