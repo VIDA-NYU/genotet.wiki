@@ -2,6 +2,7 @@
 - [Get Matrix Information](#get-matrix-information)
 - [Get Matrix](#get-matrix)
 - [Read Matrix](#read-matrix)
+- [Get Profile](#profile)
 - [TFA Profile](#tfa-profile)
 
 ### List Matrix
