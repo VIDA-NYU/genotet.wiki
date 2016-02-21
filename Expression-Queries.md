@@ -84,6 +84,28 @@ conditionRegex: string  // Regex selecting the experiment conditions (columns).
 }
 ```
 
+### Profile
+Gets the TFA profile data for selected genes.
+
+**Params**
+```js
+type: string,                   // ='profile'
+matrixName: string,             // Matrix Name of the expression matrix.
+geneNames: !Array<string>,      // Name list selecting the genes (rows).
+conditionNames: !Array<string>  // Name list selecting the experiment conditions (columns).
+```
+
+**Return**
+```js
+{
+  values: Array<Array<number>>,    // 2D profile data
+  geneNames: !Array<string>,       // As row labels
+  conditionNames: !Array<string>,  // As column labels
+  valueMin: number,                // of values in selected rows and columns
+  valueMax: number
+}
+```
+
 ### TFA Profile
 Gets the TFA profile data for selected genes.
 
@@ -98,12 +120,12 @@ conditionNames: !Array<string>  // Name list selecting the experiment conditions
 **Return**
 ```js
 {
-  geneNames: !Array<string>,       // As row labels
-  conditionNames: !Array<string>,  // As column labels
   tfaValues: !Array<{
     index: number,                 // column index. TFA values exist for a subset of values.
     value: number
   }>,
+  geneNames: !Array<string>,       // As row labels
+  conditionNames: !Array<string>,  // As column labels
   valueMin: number,                // of values in selected rows and columns
   valueMax: number
 }
