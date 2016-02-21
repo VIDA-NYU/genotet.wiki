@@ -86,7 +86,7 @@ conditionRegex: string  // Regex selecting the experiment conditions (columns).
 ```
 
 ### Profile
-Gets the TFA profile data for selected genes.
+Gets the profile data for selected genes.
 
 **Params**
 ```js
