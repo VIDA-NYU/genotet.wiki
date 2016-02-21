@@ -112,7 +112,7 @@ Gets the TFA profile data for selected genes.
 
 **Params**
 ```js
-type: string,                   // ='expression-profile'
+type: string,                   // ='tfa-profile'
 matrixName: string,             // Matrix Name of the expression matrix.
 geneNames: !Array<string>,      // Name list selecting the genes (rows).
 conditionNames: !Array<string>  // Name list selecting the experiment conditions (columns).
