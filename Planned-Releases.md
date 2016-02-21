@@ -39,12 +39,12 @@ Refactors the previous code base and provides a cleaner, easier-to-use interface
     - User may choose binding tracks to add/remove.
     - **User may choose bed tracks to add/remove. (To do: Liana)**
 * Linked Queries: The linked queries are only supported for preset layouts, e.g. 1 network + 1 expression + 1 genome browser.
-  - **Clicking a network node loads the binding track for the clicked gene, in the 1st binding track. (To do: Liana)**
-  - **Clicking a network node loads the gene profile for the clicked gene. (To do: Liana)**
-  - **Clicking a network edge _(s, t)_ loads the binding track for gene _s_, in the 1st binding track. All binding tracks are then centered at the locus of _t_. (To do: Liana)**
-  - **Clicking a network edge _(s, t)_ loads the gene profiles for gene _s_ and _t_. (To do: Liana)**
-  - **The linked queries shall be built with a code architecture that is extensible to user-configurable linked query settings. (To do: Liana)**
-  - **User is able to upload a link mapping file, e.g. mapping each gene name in the network to a binding track name. (To do: Jiaming)**
+  - Clicking a network node loads the binding track for the clicked gene, in the 1st binding track.
+  - Clicking a network node loads the gene profile for the clicked gene.
+  - Clicking a network edge _(s, t)_ loads the binding track for gene _s_, in the 1st binding track. All binding tracks are then centered at the locus of _t_.
+  - Clicking a network edge _(s, t)_ loads the gene profiles for gene _s_ and _t_.
+  - The linked queries shall be built with a code architecture that is extensible to user-configurable linked query settings.
+  - User is able to upload a link mapping file, e.g. mapping each gene name in the network to a binding track name.
 
 * User Interface
   - Side panel for view control options.
