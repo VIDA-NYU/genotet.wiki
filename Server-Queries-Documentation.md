@@ -5,13 +5,13 @@
 * [File Upload](https://github.com/ViDA-NYU/genotet/wiki/File-Upload)
 
 ### Error Handling
-All server queries shall return corresponding result in JSON on success.
-If a query failed, an error object is to be returned under the result object.
+The Genotet nodejs server serves the data via JSONP. JSONP does not support fail promise.
+Therefore we send back error within a 200 JSONP response in case of bad request.
+The network connection error and timeout are handled by the fail promise.
+All server queries shall return corresponding JSON result (via JSONP) on success.
+If a query failed, an error field shall be set under the returned object, which is handled by the front-end API to display the error message.
 ```js
 {
-  error: {
-    type: string,    // error type
-    message: string  // descriptive error message shown to the user
-  }
+  error: string // descriptive error message
 }
 ```
