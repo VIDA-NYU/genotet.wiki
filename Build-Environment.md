@@ -11,7 +11,17 @@ gulp
 ### Dev Build
 The dev build does not minify the source codes so that it is easier to debug. However, it will concat the sources so that only one js/css file is loaded in the html.
 ```bash
-gulp dev
+gulp dev       // with lint (build-dev + lint)
+gulp build-dev // without lint
+```
+
+### Compilation
+Genotet compilation is mainly used for typing the code.
+```bash
+gulp compile-qunit        // compile the front-end code, along with the qunit tests
+gulp compile-server       // compile the server source code
+gulp compile-jasmine-node // compile the server testing code
+gulp compile-all          // compile everything
 ```
 
 ### Lint Build
@@ -30,5 +40,6 @@ gem install scss_lint
 ### Test Build
 To test the build:
 ```bash
+node server/server.js --config=test/config
 gulp test
 ```
